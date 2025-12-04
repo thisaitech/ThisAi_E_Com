@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs ls:*)",
+      "Bash(dir /b \"d:\\ThisAI e-commerce app-website\\mobile-app\\components\")",
+      "Bash(dir /b \"d:\\ThisAI e-commerce app-website\\mobile-app\")",
+      "Bash(dir:*)",
+      "Bash(find:*)",
+      "Bash(npx expo start)",
+      "Bash(npx expo start:*)",
+      "Bash(timeout /t 5 /nobreak)",
+      "Bash(timeout /t 10 /nobreak)",
+      "Bash(npm install:*)",
+      "Bash(npx eas-cli:*)",
+      "Bash(npx expo prebuild:*)",
+      "Bash(./gradlew assembleRelease:*)",
+      "Bash(cmd /c \"if exist C:\\ThisAIApp rmdir /s /q C:\\ThisAIApp\")",
+      "Bash(cmd /c \"mkdir C:\\ThisAIApp && xcopy \"\"c:\\Users\\ThisAI\\Downloads\\ThisAI e-commerce app-website\\mobile-app\"\" \"\"C:\\ThisAIApp\"\" /E /I /H /Y\")",
+      "Bash(cmd /c \"dir C:\\ThisAIApp\")",
+      "Bash(powershell -Command \"if (Test-Path ''C:\\ThisAIApp'') { Remove-Item -Recurse -Force ''C:\\ThisAIApp'' }; Copy-Item -Recurse ''c:\\Users\\ThisAI\\Downloads\\ThisAI e-commerce app-website\\mobile-app'' ''C:\\ThisAIApp''\")",
+      "Bash(copy \"c:\\Users\\ThisAI\\Downloads\\ThisAI e-commerce app-website\\ICON-removebg-preview.png\" \"c:\\Users\\ThisAI\\Downloads\\ThisAI e-commerce app-website\\mobile-app\\assets\\icon.png\")",
+      "Bash(cmd /c copy:*)",
+      "Bash(gradlew.bat assembleRelease:*)",
+      "Bash(cmd /c \"cd /d c:\\Users\\ThisAI\\Downloads\\ThisAI e-commerce app-website\\mobile-app\\android && gradlew.bat assembleRelease\")",
+      "Bash(timeout:*)",
+      "Bash(cmd /c \"cd /d c:\\Users\\ThisAI\\Downloads\\ThisAI e-commerce app-website\\mobile-app\\android && dir\")",
+      "Bash(powershell -Command:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
